@@ -1,0 +1,26 @@
+{
+  "name": "socket-learnings",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pixambi/learning-s.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/pixambi/learning-s/issues"
+  },
+  "homepage": "https://github.com/pixambi/learning-s#readme",
+  "dependencies": {
+    "axios": "^0.21.1",
+    "express": "^4.22.3",
+    "lodash": "^4.17.20"
+  }
+}
