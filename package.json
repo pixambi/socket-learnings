@@ -21,6 +21,7 @@
   "dependencies": {
     "axios": "^0.21.1",
     "express": "^4.22.3",
-    "lodash": "^4.17.20"
+    "lodash": "^4.17.20",
+    "webpack": "^5.75.0"
   }
 }
